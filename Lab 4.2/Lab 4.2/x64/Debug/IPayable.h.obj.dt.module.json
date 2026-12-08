@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "Lab 4.2\\x64\\Debug\\IPayable.obj",
+            "outputs": [
+                "Lab 4.2\\x64\\Debug\\IPayable.h.obj.dt.module.json",
+                "Lab 4.2\\x64\\Debug\\IPayable.h.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}
